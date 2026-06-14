@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wort-Ketten-Spiel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>🔗 Wort-Ketten-Spiel</h1>
+    <p class="subtitle">Finde ein Wort, das mit dem letzten Buchstaben des vorherigen beginnt – bevor die Zeit abläuft!</p>
+
+    <div class="stats">
+      <div class="stat">
+        <span class="label">Punkte</span>
+        <span class="value" id="score">0</span>
+      </div>
+      <div class="stat">
+        <span class="label">Highscore</span>
+        <span class="value" id="highscore">0</span>
+      </div>
+      <div class="stat">
+        <span class="label">Zeit</span>
+        <span class="value" id="time">15.0</span>
+      </div>
+    </div>
+
+    <div class="timer-bar">
+      <div class="timer-fill" id="timerFill"></div>
+    </div>
+
+    <div class="prompt" id="prompt">
+      Drücke <strong>Start</strong>, um zu beginnen!
+    </div>
+
+    <form id="form" autocomplete="off">
+      <input type="text" id="input" placeholder="Dein Wort..." disabled>
+      <button type="submit" id="submitBtn" disabled>Senden</button>
+    </form>
+
+    <div class="message" id="message"></div>
+
+    <button id="startBtn" class="start-btn">Start</button>
+
+    <div class="chain" id="chain"></div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
